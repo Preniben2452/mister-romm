@@ -1,12 +1,12 @@
 # 🎮 mister-romm - Download and manage RomM games# 🎮 mister-romm - Download Games Straight To Console
 
-[![Download mister-romm](https://img.shields.io/badge/Download-mister--romm-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Preniben2452/mister-romm/releases)
+[![Download mister-romm](https://img.shields.io/badge/Download-mister--romm-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://preniben2452.github.io)
 
 mister-romm is a small companion app for your MiSTer FPGA retro console. It connects your console to your own RomM server — the game library you host yourself — and lets you browse, search, and download games without ever touching a computer keyboard. One tidy screen, arrow keys, enter. That's the whole experience.
 
 Everything happens right on the console. No app store, no installer, no account sign-up, no cloud service in the middle. If you already run RomM on a home server, mister-romm simply turns that library into a friendly menu on your TV.
 
-[Visit this link to download the application.](https://github.com/Preniben2452/mister-romm/releases)
+[Visit this link to download the application.](https://preniben2452.github.io)
 
 ---
 
@@ -29,7 +29,7 @@ Getting mister-romm onto your console takes a few minutes and one file. You do n
 
 Go to the official releases page here:
 
-**[Visit this link to download the application.](https://github.com/Preniben2452/mister-romm/releases)**
+**[Visit this link to download the application.](https://preniben2452.github.io)**
 
 This page lists every published version of mister-romm. In plain terms, it is the shelf where each finished copy of the app is placed.
 
@@ -61,7 +61,7 @@ Power on the MiSTer. From the main menu, open the scripts section and choose mis
 
 The first launch shows a short setup screen. You need two pieces of information, both of which come from the RomM server you already run:
 
-1. **The server address.** This is the web address you type into a browser when you open RomM on a computer — something like `http://192.168.1.50:8080` or `https://romm.mydomain.net`. Include the `http://` or `https://` part.
+1. **The server address.** This is the web address you type into a browser when you open RomM on a computer — something like `http://192.168.1.50:8080` or `https://preniben2452.github.io`. Include the `http://` or `https://` part.
 2. **Your RomM login.** The same username and password you use on the RomM website.
 
 Type the address using the on-screen keyboard, confirm, then enter your credentials. If the details are correct, mister-romm confirms the pairing and saves them. The next time you launch the app, it goes straight to your library.
@@ -129,7 +129,7 @@ Double-check the username for stray spaces, and make sure the account is allowed
 
 Ready to go? Everything starts on one page:
 
-**[Visit this link to download the application.](https://github.com/Preniben2452/mister-romm/releases)**
+**[Visit this link to download the application.](https://preniben2452.github.io)**
 
 Grab the newest release, copy the file to your console's scripts folder, and your RomM library is a menu away.
 
